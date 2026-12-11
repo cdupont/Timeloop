@@ -18,6 +18,7 @@ Launch the demo:
 timetravel
 ```
 
+You can also download and install the executable for Linux, MacOS or Windows here: https://github.com/cdupont/Timeloop/releases/tag/v1.0
 
 How to play
 ===========
